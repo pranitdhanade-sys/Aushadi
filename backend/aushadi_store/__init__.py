@@ -1,0 +1,1 @@
+# Aushadi Store - Django Project
